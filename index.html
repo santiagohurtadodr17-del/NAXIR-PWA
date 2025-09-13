@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAXIR - Prevención en Bosa Recreo</title>
+  <link rel="manifest" href="manifest.json">
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("service-worker.js")
+        .then(() => console.log("Service Worker registrado."))
+        .catch(err => console.error("Error registrando Service Worker:", err));
+    }
+  </script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background: #fafafa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #5a1e5c, #2c7c7a, #1e3a8a);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      max-width: 120px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #2c7c7a;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: #1a4a4b;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #2c7c7a;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 15px 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #5a1e5c;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+    .btn {
+      display: inline-block;
+      background: #2c7c7a;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #1a4a4b;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icons/icon-192.png" alt="Logo NAXIR">
+    <h1>NAXIR</h1>
+    <p>Prevención de la drogadicción en jóvenes de Bosa Recreo</p>
+  </header>
+
+  <nav>
+    <a href="#que-es">¿Qué es?</a>
+    <a href="#whatsapp">WhatsApp</a>
+    <a href="#centro">Centro de Atención</a>
+    <a href="#podcast">Podcast</a>
+  </nav>
+
+  <section id="que-es">
+    <h2>¿Qué es la drogadicción?</h2>
+    <div class="card">
+      <p>
+        La drogadicción es una problemática que afecta a muchos jóvenes, dañando su salud,
+        sus relaciones familiares y su futuro. En Bosa Recreo buscamos generar conciencia,
+        brindando herramientas de prevención y apoyo para que los jóvenes elijan un camino
+        libre de adicciones.
+      </p>
+    </div>
+  </section>
+
+  <section id="whatsapp">
+    <h2>Canal WhatsApp</h2>
+    <div class="card">
+      <p><strong>Anímate a cambiar tu mundo.</strong></p>
+      <p>Te damos ayuda inmediata con este número en Colombia:</p>
+      <a href="https://wa.me/573166301230" target="_blank" class="btn">Escribir al WhatsApp</a>
+      <p><strong>Número directo:</strong> +57 316 630 1230</p>
+    </div>
+  </section>
+
+  <section id="centro">
+    <h2>Centro de Atención</h2>
+    <div class="card">
+      <p>Si necesitas orientación o apoyo adicional, puedes acudir al centro de atención para los que prueban las drogas en Bogotá:</p>
+      <a href="https://bogota.gov.co/mi-ciudad/salud/el-centro-de-atencion-para-los-que-prueban-las-drogas" target="_blank" class="btn">Ir al Centro de Atención</a>
+    </div>
+  </section>
+
+  <section id="podcast">
+    <h2>Podcast</h2>
+    <div class="card">
+      <p>Escucha charlas, testimonios e información sobre cómo prevenir y superar la drogadicción:</p>
+      <a href="#" class="btn">Ir al Podcast</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 NAXIR | Prevención de la drogadicción en jóvenes de Bosa Recreo</p>
+  </footer>
+</body>
+</html>
